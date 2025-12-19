@@ -1,0 +1,1 @@
+This document contains the beginner friendly content on "Celestial Coordinate Systems and Time". I worked on this module, which is one of several modules which were launched as a course on Astronomy for IIT Bombay students, by IITB's Astronomy club KRITTIKA
